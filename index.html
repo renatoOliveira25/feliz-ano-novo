@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Feliz Ano Novo </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+
+  <main class="card">
+    <p class="greeting">Feliz</p>
+    <h1 class="title">Ano Novo</h1>
+
+    <div class="year-window" aria-live="polite">
+      <span class="year year--current" id="currentYear"></span>
+      <span class="year year--next" id="nextYear"></span>
+    </div>
+
+    <p class="message">Que este novo ano traga <span>realizações</span>, <span>saúde</span> e <span>muita alegria</span> para você e quem ama.</p>
+  </main>
+
+  <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

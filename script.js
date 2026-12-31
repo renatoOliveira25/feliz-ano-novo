@@ -1,6 +1,6 @@
 // Ano atual via Date e próximo ano incrementado
 const now = new Date();
-const currentYear = now.getFullYear();
+const currentYear = 2026;
 const nextYear = currentYear + 1;
 
 document.getElementById('currentYear').textContent = currentYear;
